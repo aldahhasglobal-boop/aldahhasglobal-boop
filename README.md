@@ -1,16 +1,17 @@
-## Hi there 👋
+# ART OF INTELLIGENCE
 
-<!--
-**aldahhasglobal-boop/aldahhasglobal-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Workflow automation, API & webhook integration, and process engineering — fixed scope with a written quote first.
 
-Here are some ideas to get you started:
+**Official site:** https://art-of-intelligence.web.app/en/?utm_source=github&utm_medium=profile&utm_campaign=zc-2026-12&utm_content=profile-readme
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+- **OMEGA FIX** (from 299 SAR / ~$80): Repair a broken workflow, webhook, or API integration — diagnosis, fix, a rerunnable test, and a short handover note. [Request a fix](https://art-of-intelligence.web.app/en/services/api-integration/?utm_source=github&utm_medium=profile&utm_campaign=zc-2026-12&utm_content=profile-readme)
+- **OMEGA AUDIT** (from 499 SAR / ~$133): Audit one process and receive a written savings & automation plan. [Request an audit](https://art-of-intelligence.web.app/en/services/business-automation/?utm_source=github&utm_medium=profile&utm_campaign=zc-2026-12&utm_content=profile-readme)
+- **OMEGA AUTOMATE** (from 1,500 SAR / ~$400): Scoped end-to-end automation build. [Start a build](https://art-of-intelligence.web.app/en/services/business-automation/?utm_source=github&utm_medium=profile&utm_campaign=zc-2026-12&utm_content=profile-readme)
+- **OMEGA CARE** (from 299 SAR/mo): Ongoing monitoring & maintenance. [Learn more](https://art-of-intelligence.web.app/en/services/crm-workflow/?utm_source=github&utm_medium=profile&utm_campaign=zc-2026-12&utm_content=profile-readme)
+
+## Guides & Contact
+- [What a complete automation scope includes](https://art-of-intelligence.web.app/en/insights/what-automation-includes/?utm_source=github&utm_medium=profile&utm_campaign=zc-2026-12&utm_content=profile-readme)
+- [Briefing a software partner](https://art-of-intelligence.web.app/en/insights/briefing-a-software-partner/?utm_source=github&utm_medium=profile&utm_campaign=zc-2026-12&utm_content=profile-readme)
+- **Quote form:** https://art-of-intelligence.web.app/en/contact/?utm_source=github&utm_medium=profile&utm_campaign=zc-2026-12&utm_content=profile-readme
+- **Arabic:** https://art-of-intelligence.web.app/ar/?utm_source=github&utm_medium=profile&utm_campaign=zc-2026-12&utm_content=profile-readme
